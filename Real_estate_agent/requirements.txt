@@ -1,0 +1,12 @@
+openai
+python-dotenv
+requests
+tqdm
+loguru
+tenacity
+sentence-transformers
+openai 
+python-dotenv  
+colorama 
+pandas 
+streamlit
